@@ -1,0 +1,6 @@
+{
+  "watch": ["src", "index.js"],
+  "ignore": ["test-client.js", "agent-b.js", "scripts/**", "node_modules/**"],
+  "ext": "js,json",
+  "delay": 500
+}
