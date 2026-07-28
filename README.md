@@ -1,4 +1,4 @@
-# Live Ops Helpdesk — Track B Backend
+# Live Ops Helpdesk
 
 Real-time helpdesk backend built with **Node.js**, **Express**, and **Socket.io**. Supports multi-agent ticket locking so two agents cannot work on the same ticket simultaneously.
 
